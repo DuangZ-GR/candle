@@ -1,0 +1,4 @@
+interface:
+  display_name: "Op Gap Triage"
+  short_description: "Classify Candle pytest failures into likely ownership layers"
+  default_prompt: "Use $op-gap-triage to triage this Candle pytest failure and point me to the likely gap, files, and next commands."
